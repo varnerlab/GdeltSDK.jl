@@ -165,7 +165,7 @@ end
         @test endswith(name, "EndpointModel")
 
         # the docstring -
-        text = string(Docs.doc(model));
+        text = docstring_text(model);
         @test length(split(strip(text), '\n')) >= 3
         @test occursin("### Fields", text)
         @test occursin("### Constructors", text)

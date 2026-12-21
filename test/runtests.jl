@@ -15,6 +15,7 @@ using Logging
 global_logger(ConsoleLogger(stderr, Logging.Warn));
 
 include("server.jl"); # the local server of the tests, and the fixtures
+include("docstrings.jl"); # the docstrings of the endpoint models
 
 @testset "GdeltSDK" begin
     include("docs.jl");        # README and documentation

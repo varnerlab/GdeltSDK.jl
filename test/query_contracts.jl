@@ -35,11 +35,11 @@ end
 end
 
 @testset "DOC history and TV response units" begin
-    @test occursin("2017", string(Base.Docs.doc(AbstractGdeltDocEndpointModel)))
+    @test occursin("2017", docstring_text(AbstractGdeltDocEndpointModel))
     for model ∈ (MyGdeltTelevisionAICapNlpEntityDetailsEndpointModel, MyGdeltTelevisionAIVisualEntityDetailsEndpointModel)
-        @test occursin("more rows", string(Base.Docs.doc(model)))
+        @test occursin("more rows", docstring_text(model))
     end
-    doc = string(Base.Docs.doc(MyGdeltTelevisionTimelineVolumeNormalizedEndpointModel));
+    doc = docstring_text(MyGdeltTelevisionTimelineVolumeNormalizedEndpointModel);
     @test !occursin("returns percents", doc)
 end
 

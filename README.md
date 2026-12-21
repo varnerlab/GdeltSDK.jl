@@ -1,5 +1,7 @@
 # GdeltSDK.jl
 
+[![CI](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml?query=branch%3Amain) [![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://varnerlab.github.io/gdelt-sdk/dev/)
+
 Search news coverage, read television captions, and download event and article records from the Global Database of Events, Language, and Tone (GDELT) in Julia. Each endpoint has a model that specifies what to request. By default, the `api(...)` function returns the result as a DataFrame. GDELT requires no account or API key.
 
 ## Install
