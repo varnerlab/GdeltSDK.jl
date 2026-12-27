@@ -140,8 +140,8 @@ end
     @test occursin("$(length(models)) endpoint models", readme) == true
 
     # the badges of the CI workflow and the documentation site sit under the title -
-    ci_badge = "[![CI](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml?query=branch%3Amain)";
-    docs_badge = "[![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://varnerlab.github.io/gdelt-sdk/dev/)";
+    ci_badge = "[![CI](https://github.com/varnerlab/GdeltSDK.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/varnerlab/GdeltSDK.jl/actions/workflows/CI.yml?query=branch%3Amain)";
+    docs_badge = "[![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://varnerlab.github.io/GdeltSDK.jl/dev/)";
     @test lines[3] == "$(ci_badge) $(docs_badge)"
 
     # the scripts moved from bin/ to scripts/: one sentence says so, and no other line names bin/ -

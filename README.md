@@ -1,12 +1,19 @@
 # GdeltSDK.jl
 
-[![CI](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/varnerlab/gdelt-sdk/actions/workflows/CI.yml?query=branch%3Amain) [![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://varnerlab.github.io/gdelt-sdk/dev/)
+[![CI](https://github.com/varnerlab/GdeltSDK.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/varnerlab/GdeltSDK.jl/actions/workflows/CI.yml?query=branch%3Amain) [![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://varnerlab.github.io/GdeltSDK.jl/dev/)
 
 Search news coverage, read television captions, and download event and article records from the Global Database of Events, Language, and Tone (GDELT) in Julia. Each endpoint has a model that specifies what to request. By default, the `api(...)` function returns the result as a DataFrame. GDELT requires no account or API key.
 
 ## Install
 
-With Julia 1.10 or later, install the dependencies from the repository folder containing `Project.toml`.
+To use the package in a Julia 1.10 or later project, run
+
+```julia
+using Pkg
+Pkg.add(url = "https://github.com/varnerlab/GdeltSDK.jl.git")
+```
+
+For the recorder, scripts and examples that use repository files, clone this repository first. With Julia 1.10 or later, install the dependencies from the repository folder containing `Project.toml`.
 
 ```bash
 julia --project=. --startup-file=no -e 'using Pkg; Pkg.instantiate()'
@@ -135,3 +142,11 @@ This repository covers the GDELT news data. Topic areas are economic data and Fe
 | Samaa Zaman | Social media and news |
 | Prince Annor | Modeling and statistics |
 | Vivian Yin | Software infrastructure |
+
+## Citation
+
+Please cite the version of GdeltSDK.jl you used. GitHub's **Cite this repository** menu provides a citation based on [CITATION.cff](CITATION.cff).
+
+## Development
+
+We used Claude to help implement the API client, write tests and draft documentation. A human maintainer reviewed the generated code. We used OpenAI Codex to help prepare the package for Julia's General registry and check the installation and tests.

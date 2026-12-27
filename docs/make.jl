@@ -9,10 +9,10 @@ makedocs(;
     modules = [GdeltSDK],
     sitename = "GdeltSDK.jl",
     authors = "Cornell MEng Prediction Markets Team",
-    repo = Documenter.Remotes.GitHub("varnerlab", "gdelt-sdk"),
+    repo = Documenter.Remotes.GitHub("varnerlab", "GdeltSDK.jl"),
     format = Documenter.HTML(;
         prettyurls = GITHUB_ACTIONS,
-        canonical = "https://varnerlab.github.io/gdelt-sdk",
+        canonical = "https://varnerlab.github.io/GdeltSDK.jl",
         edit_link = "main",
         # The TV 2.0 and TV AI reference includes 25 models on one page.
         size_threshold_warn = 240 * 1024,
@@ -44,7 +44,7 @@ makedocs(;
 
 if GITHUB_ACTIONS && get(ENV, "GITHUB_EVENT_NAME", "") == "push"
     deploydocs(;
-        repo = "github.com/varnerlab/gdelt-sdk.git",
+        repo = "github.com/varnerlab/GdeltSDK.jl.git",
         devbranch = "main",
     )
 end
