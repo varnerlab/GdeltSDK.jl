@@ -41,6 +41,22 @@ size(articles), metadata(articles, "malformed_rows")
 
 The 23:00 UTC batch yielded 536 article records with 27 columns and zero rows skipped for an incorrect field count. Each record gives the article's URL and fields such as people, themes, and tone. To inspect the archive address, call `url(client, batch)`. To save the original ZIP in the current folder, call `download(client, batch, ".")`.
 
+## Using multiple SDKs
+
+The Varnerlab SDKs deliberately use the same names for common operations. Each module defines its own `url` and `api` functions. When you use several SDKs together, `import` the modules and qualify each call so Julia knows which function to use.
+
+For example, build the two requests and inspect their URLs without sending them.
+
+```julia
+import BlueskySDK, GdeltSDK
+
+profile = BlueskySDK.build(BlueskySDK.MyBlueskyActorGetProfileEndpointModel, (actor = "bsky.app",))
+BlueskySDK.url(BlueskySDK.BlueskyClient(), profile)
+
+files = GdeltSDK.build(GdeltSDK.MyGdeltLatestFilesEndpointModel)
+GdeltSDK.url(GdeltSDK.GdeltClient(), files)
+```
+
 ## The endpoints
 
 The package has 80 endpoint models. A model selects a query mode, a file inventory, a dataset file type, or a lookup table.
