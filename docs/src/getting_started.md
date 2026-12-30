@@ -2,9 +2,18 @@
 
 GDELT publishes an inventory of the newest event, mention, and Global Knowledge Graph (GKG) files. Each GKG record describes one article. This example builds the inventory request, reads a saved inventory, and uses the GKG entry to find the address of the article archive.
 
+## Install the package
+
+To install GdeltSDK in a Julia 1.10 or later project, run
+
+```julia
+using Pkg
+Pkg.add("GdeltSDK")
+```
+
 ## Start Julia
 
-From the repository folder, install the project dependencies and start Julia 1.10 or later with the package loaded.
+To use the saved data in this guide or run the recorder scripts, clone the [repository](https://github.com/varnerlab/GdeltSDK.jl). From the repository folder, install the project dependencies and start Julia 1.10 or later with the package loaded.
 
 ```bash
 julia --project=. --startup-file=no -e 'using Pkg; Pkg.instantiate()'
